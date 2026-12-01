@@ -23,28 +23,6 @@ The dashboard uses a consistent **Royal Purple, Lavender, and Deep Navy** visual
 
 ---
 
-## 🖼️ Project Preview
-
-### Home Page
-
-_Add your Home Page screenshot below._
-
-![Home Page](images/home-page.png)
-
-### Sales Dashboard
-
-_Add your complete Sales Dashboard screenshot below._
-
-![Sales Dashboard](images/sales-dashboard.png)
-
-### Order Details Page
-
-_Add your complete Order Details screenshot below._
-
-![Order Details](images/order-details.png)
-
----
-
 ## 🎯 Project Objectives
 
 - Analyze overall sales and profit performance.
