@@ -121,18 +121,6 @@ The Sales Dashboard provides a visual overview of business performance.
 
 
 
-<img width="215" height="125" alt="05_slicer_category" src="https://github.com/user-attachments/assets/375dd55c-a6ce-48a4-a77b-13d0f2683530" />
-
-
-<img width="215" height="170" alt="06_slicer_region" src="https://github.com/user-attachments/assets/54135772-780b-4862-99d1-7dd19fb8f77e" />
-
-
-<img width="340" height="227" alt="07_bar_profit_by_region" src="https://github.com/user-attachments/assets/2576abb5-cb60-4e39-8f8b-7e31713fdf8c" />
-
-
-<img width="284" height="136" alt="09_pie_profit_by_category" src="https://github.com/user-attachments/assets/bd335de4-02fd-4fcd-81c3-1be5623f905e" />
-
-
 ### 3. Order Details
 
 The Order Details page provides detailed information about individual orders.
@@ -297,10 +285,37 @@ This dashboard helps users:
 
 ---
 
-## 📁 Repository Structure
+📁 Repository Structure
 
-<img width="1536" height="1024" alt="structure" src="https://github.com/user-attachments/assets/bc21b3c9-35b6-4d73-b8bb-1ddde23d7d54" />
-
+Sales-Customer-Intelligence-Dashboard/
+│
+├── README.md
+│
+├── Dataset/
+│   └── superstore.csv
+│
+├── PowerBI/
+│   └── Sales_Customer_Intelligence.pbix
+│
+├── images/
+│   ├── home-page.png
+│   ├── sales-dashboard.png
+│   ├── order-details.png
+│   ├── kpi-cards.png
+│   ├── sales-by-category.png
+│   ├── profit-by-region.png
+│   ├── profit-by-category.png
+│   ├── dashboard-filters.png
+│   ├── order-details-table.png
+│   ├── dashboard-theme.png
+│   ├── power-query-cleaning.png
+│   ├── category-filter.png
+│   ├── region-filter.png
+│   ├── dashboard-interaction.png
+│   ├── page-navigation.png
+│   └── full-report.png
+│
+└── LICENSE
 
 ## 🚀 How to Use This Project
 
