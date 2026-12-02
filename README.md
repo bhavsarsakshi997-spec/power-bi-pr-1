@@ -7,6 +7,10 @@
 
 ---
 
+# Video Link
+
+https://drive.google.com/file/d/1oJ_R6HLI4mc-ilw6pTxMsJYh8i7aehGD/view?usp=drive_link
+
 ## 📌 Project Overview
 
 The **Sales & Customer Intelligence Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI.
@@ -149,7 +153,8 @@ This page helps users explore order-level information in a structured table form
 
 **Screenshot:**
 
-<img width="1343" height="705" alt="Screenshot 2026-12-01 114326" src="https://github.com/user-attachments/assets/416eaa47-e1e5-4862-abfa-e4730d7abf7f" />
+<img width="1722" height="782" alt="image" src="https://github.com/user-attachments/assets/90dd1475-cdb4-4607-8e12-c381f107c098" />
+
 
 
 ---
