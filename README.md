@@ -284,7 +284,6 @@ This dashboard helps users:
 - Make data-driven business observations.
 
 ---
-
 📁 Repository Structure
 
 Sales-Customer-Intelligence-Dashboard/
@@ -292,7 +291,7 @@ Sales-Customer-Intelligence-Dashboard/
 ├── README.md
 │
 ├── Dataset/
-│   └── superstore.csv
+│   └── Superstore.csv
 │
 ├── PowerBI/
 │   └── Sales_Customer_Intelligence.pbix
@@ -302,18 +301,12 @@ Sales-Customer-Intelligence-Dashboard/
 │   ├── sales-dashboard.png
 │   ├── order-details.png
 │   ├── kpi-cards.png
-│   ├── sales-by-category.png
-│   ├── profit-by-region.png
-│   ├── profit-by-category.png
-│   ├── dashboard-filters.png
-│   ├── order-details-table.png
-│   ├── dashboard-theme.png
-│   ├── power-query-cleaning.png
-│   ├── category-filter.png
-│   ├── region-filter.png
-│   ├── dashboard-interaction.png
+│   ├── bar-chart.png
+│   ├── pie-chart.png
+│   ├── slicers.png
+│   ├── order-table.png
 │   ├── page-navigation.png
-│   └── full-report.png
+│   └── power-query.png
 │
 └── LICENSE
 
