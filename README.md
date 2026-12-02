@@ -117,7 +117,8 @@ The Sales Dashboard provides a visual overview of business performance.
 
 **Sales Dashboard Screenshots:**
 
-<img width="1277" height="162" alt="Screenshot 2026-12-01 114912" src="https://github.com/user-attachments/assets/852988fd-2d94-4a85-a329-7ac85983f8d7" />
+<img width="1357" height="772" alt="image" src="https://github.com/user-attachments/assets/1255f774-3abe-49bf-8588-7584d8ce015e" />
+
 
 
 <img width="215" height="125" alt="05_slicer_category" src="https://github.com/user-attachments/assets/375dd55c-a6ce-48a4-a77b-13d0f2683530" />
