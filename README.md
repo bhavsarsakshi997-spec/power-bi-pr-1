@@ -86,7 +86,7 @@ The Home Page acts as the main navigation screen of the report.
 
 **Screenshot:**
 
-![Home Page Design] <img width="1672" height="941" alt="1" src="https://github.com/user-attachments/assets/01c648d9-74e9-4f6b-a7cd-7ce7048dd65c" />
+<img width="1292" height="722" alt="image" src="https://github.com/user-attachments/assets/9dd7f0df-8817-4dc2-abe2-26bc0e067fd7" />
 
 
 ### 2. Sales Dashboard
@@ -121,7 +121,6 @@ The Sales Dashboard provides a visual overview of business performance.
 
 
 
-
 ### 3. Order Details
 
 The Order Details page provides detailed information about individual orders.
@@ -144,8 +143,6 @@ This page helps users explore order-level information in a structured table form
 **Screenshot:**
 
 <img width="1276" height="712" alt="image" src="https://github.com/user-attachments/assets/a83f0457-a4ce-4d7a-98ac-6617438e7cff" />
-
-
 
 
 ---
